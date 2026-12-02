@@ -1,0 +1,1190 @@
+/* =========================================
+   SKILLSWAP - PROFESSIONAL WEBSITE
+   Theme: Burgundy, Peach, Cream & Sage
+========================================= */
+
+/* 1. BASIC SETTINGS */
+
+:root {
+    --primary: #542638;
+    --accent: #C87959;
+    --background: #F5EBDD;
+    --white: #FFFDF9;
+    --sage: #A8B5A0;
+    --light-sage: #E8EDE3;
+    --text: #725B60;
+    --shadow: 0 8px 25px rgba(84, 38, 56, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: var(--background);
+    color: var(--primary);
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    transition: 0.3s ease;
+}
+
+
+/* 2. HEADER & LOGO */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: var(--white);
+    box-shadow: 0 3px 18px rgba(84, 38, 56, 0.07);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    white-space: nowrap;
+}
+
+.logo-icon {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--accent);
+}
+
+.logo-icon svg {
+    width: 100%;
+    height: 100%;
+    max-width: 34px;
+    max-height: 34px;
+}
+
+.logo-highlight {
+    color: var(--accent);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.navbar a {
+    position: relative;
+    padding-bottom: 5px;
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2.5px;
+    background: var(--accent);
+    border-radius: 2px;
+    transition: width 0.25s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--accent);
+}
+
+.navbar a:hover::after,
+.navbar a.active::after {
+    width: 100%;
+}
+
+.nav-auth {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-badge {
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--primary);
+    background: var(--light-sage);
+    padding: 7px 12px;
+    border-radius: 6px;
+}
+
+.nav-auth .secondary-btn {
+    padding: 9px 16px;
+    margin: 0;
+    font-size: 13px;
+}
+
+.nav-btn {
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid var(--primary);
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.nav-btn:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+
+/* 3. COMMON ELEMENTS */
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.section-intro {
+    color: var(--text);
+    max-width: 600px;
+    margin: -25px auto 40px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px 8px 5px 0;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.primary-btn {
+    background: var(--primary);
+    color: white;
+    border: 1px solid var(--primary);
+}
+
+.primary-btn:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+
+.secondary-btn {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    background: transparent;
+}
+
+.secondary-btn:hover {
+    background: var(--primary);
+    color: white;
+}
+
+
+/* 4. HERO SECTION */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 90px 8%;
+    min-height: 570px;
+    background: var(--background);
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 57px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+    color: var(--primary);
+    letter-spacing: -1px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero-text > p:not(.eyebrow) {
+    color: var(--text);
+    max-width: 500px;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    margin-top: 25px;
+}
+
+.hero-note {
+    margin-top: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--accent);
+    letter-spacing: 1px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 15px 15px 0 var(--sage);
+}
+
+
+/* 5. STATS SECTION */
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 8%;
+    background: var(--primary);
+    color: white;
+    text-align: center;
+}
+
+.stats h2 {
+    color: #E9B99F;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.stats p {
+    color: var(--background);
+    font-size: 14px;
+}
+
+
+/* 6. ABOUT SECTION */
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding: 95px 8%;
+    background: var(--white);
+}
+
+.about-image,
+.about-text {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.about-text > p:not(.eyebrow) {
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+
+/* 7. HOW IT WORKS */
+
+.how {
+    padding: 90px 8%;
+    text-align: center;
+    background: var(--light-sage);
+}
+
+.how h2,
+.skills h2,
+.why h2,
+.testimonials h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.step-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.step-card {
+    background: var(--white);
+    padding: 35px 25px;
+    border-radius: 14px;
+    flex: 1;
+    border-bottom: 4px solid var(--accent);
+    transition: 0.3s;
+}
+
+.step-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+}
+
+.step-card span {
+    color: var(--accent);
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.step-card h3 {
+    margin: 12px 0;
+    font-size: 21px;
+}
+
+.step-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+
+/* 8. EXPLORE SKILLS */
+
+.skills {
+    padding: 95px 8%;
+    text-align: center;
+    background: var(--background);
+}
+
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.skill-card {
+    background: var(--white);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: left;
+    padding-bottom: 25px;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(84, 38, 56, 0.15);
+}
+
+.skill-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.skill-card:hover img {
+    transform: scale(1.04);
+}
+
+.skill-card h3 {
+    font-size: 20px;
+    padding: 18px 20px 5px;
+}
+
+.skill-card p {
+    color: var(--text);
+    font-size: 14px;
+    padding: 0 20px 12px;
+}
+
+.skill-card a,
+.explore-skill-btn {
+    display: inline-block;
+    color: var(--accent);
+    background: none;
+    border: none;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin-left: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.skill-card a:hover,
+.explore-skill-btn:hover {
+    color: var(--primary);
+}
+
+/* Selected Explore Topic Box */
+.explore-topic-box {
+    max-width: 760px;
+    margin: 35px auto 0;
+    background: var(--white);
+    border-left: 5px solid var(--accent);
+    padding: 24px 28px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    text-align: left;
+}
+
+.explore-topic-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.explore-topic-header h3 {
+    font-size: 22px;
+    color: var(--primary);
+}
+
+.explore-topic-header .secondary-btn {
+    padding: 7px 14px;
+    font-size: 13px;
+    margin: 0;
+}
+
+.explore-topic-box p {
+    color: var(--text);
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+/* Shared Community Skills Box */
+.community-skills-box {
+    max-width: 760px;
+    margin: 45px auto 0;
+    background: var(--white);
+    padding: 25px 30px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    text-align: left;
+}
+
+.community-skills-box h3 {
+    font-size: 21px;
+    margin-bottom: 16px;
+    color: var(--primary);
+}
+
+#user-skills-list {
+    display: grid;
+    gap: 14px;
+}
+
+.shared-skill-card {
+    background: var(--light-sage);
+    padding: 16px 20px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary);
+}
+
+.shared-skill-card h4 {
+    font-size: 18px;
+    color: var(--primary);
+    margin-bottom: 6px;
+}
+
+.shared-skill-card p {
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 4px;
+}
+
+.skill-card-actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.skill-card-actions .primary-btn,
+.skill-card-actions .secondary-btn {
+    padding: 8px 15px;
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* 9. OFFER A SKILL */
+
+.offer {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding: 90px 8%;
+    background: var(--white);
+}
+
+.offer-text,
+.offer-image {
+    flex: 1;
+}
+
+.offer-text h2 {
+    font-size: 39px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.offer-text h2 span {
+    color: var(--accent);
+}
+
+.offer-text > p:not(.eyebrow) {
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+.offer-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 12px 12px 0 var(--sage);
+}
+
+
+/* 10. LEARNING PARTNER */
+
+.partner {
+    padding: 85px 20px;
+    text-align: center;
+    background: var(--light-sage);
+}
+
+.partner h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.partner > p:not(.eyebrow) {
+    max-width: 600px;
+    margin: 0 auto 25px;
+    color: var(--text);
+}
+
+
+/* 11. WHY CHOOSE US */
+
+.why {
+    padding: 90px 8%;
+    text-align: center;
+    background: var(--white);
+}
+
+.why-container {
+    display: flex;
+    gap: 25px;
+}
+
+.why-card {
+    flex: 1;
+    background: var(--light-sage);
+    padding: 32px 22px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.why-card h3 {
+    margin-bottom: 15px;
+    color: var(--primary);
+}
+
+.why-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+
+/* 12. TESTIMONIALS */
+
+.testimonials {
+    padding: 90px 8%;
+    text-align: center;
+    background: var(--background);
+}
+
+.testimonial-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.testimonial-card {
+    background: var(--white);
+    padding: 35px;
+    border-radius: 14px;
+    border-left: 4px solid var(--accent);
+    box-shadow: var(--shadow);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+
+.testimonial-card p {
+    color: var(--text);
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.testimonial-card h3 {
+    color: var(--primary);
+    font-size: 19px;
+}
+
+.testimonial-card span {
+    color: var(--accent);
+    font-size: 13px;
+}
+
+
+/* 13. JOIN SECTION */
+
+.join {
+    text-align: center;
+    padding: 90px 20px;
+    background: var(--sage);
+}
+
+.join h2 {
+    color: var(--primary);
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.join h2 span {
+    color: var(--white);
+}
+
+.join > p:not(.eyebrow) {
+    color: #3F4A3E;
+    margin-bottom: 25px;
+}
+
+
+/* 14. CONTACT SECTION */
+
+.contact {
+    text-align: center;
+    padding: 75px 20px;
+    background: var(--white);
+}
+
+.contact h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.contact > p:not(.eyebrow) {
+    color: var(--text);
+    margin-bottom: 22px;
+}
+
+
+/* 14B. SHARED FORMS */
+
+.app-form {
+    background: var(--light-sage);
+    padding: 25px;
+    border-radius: 14px;
+    margin: 22px auto 0;
+    max-width: 520px;
+    text-align: left;
+    box-shadow: var(--shadow);
+}
+
+.contact .app-form {
+    background: var(--background);
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--primary);
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--sage);
+    border-radius: 7px;
+    font-size: 14px;
+    color: var(--primary);
+    background: var(--white);
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--accent);
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-status {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+
+/* 14C. LOGIN & SIGN UP MODAL */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(84, 38, 56, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.modal-box {
+    background: var(--white);
+    width: 100%;
+    max-width: 430px;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(84, 38, 56, 0.25);
+    position: relative;
+}
+
+.modal-close-btn {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+.auth-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.auth-tab {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid var(--sage);
+    background: var(--background);
+    color: var(--primary);
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-tab.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.modal-box .app-form {
+    margin-top: 0;
+    box-shadow: none;
+}
+
+
+/* 15. FOOTER */
+
+.footer {
+    background: var(--primary);
+    color: white;
+    padding: 55px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer .logo {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: var(--background);
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links h3 {
+    color: #E9B99F;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: var(--background);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #E9B99F;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #805365;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    color: var(--background);
+    font-size: 13px;
+}
+
+
+/* 16. RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 65px 6%;
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .skill-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about,
+    .offer {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .header {
+        flex-direction: column;
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        gap: 12px 17px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .hero,
+    .about,
+    .offer {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .hero-text > p:not(.eyebrow) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-note {
+        margin-bottom: 15px;
+    }
+
+    .about-image img,
+    .offer-image img {
+        height: 270px;
+    }
+
+    .about-text h2,
+    .offer-text h2 {
+        font-size: 30px;
+    }
+
+    .stats {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .step-container,
+    .why-container {
+        flex-direction: column;
+    }
+
+    .skill-container {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-container {
+        grid-template-columns: 1fr;
+    }
+
+    .how h2,
+    .skills h2,
+    .why h2,
+    .testimonials h2,
+    .partner h2,
+    .contact h2 {
+        font-size: 29px;
+    }
+
+    .join h2 {
+        font-size: 30px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-brand .logo {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .navbar {
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 11px 17px;
+        font-size: 13px;
+    }
+
+}
+/* 1. Brand / Website Name Thora Bara aur Bold */
+.logo, .navbar-brand, .brand-name {
+    font-size: 1.85rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+}
+
+/* 2. Navbar Right Buttons: Sign Up + Round Bold Join Us */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-signup-link {
+    background: transparent;
+    border: none;
+    color: #3d1e26;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 8px 10px;
+}
+
+.nav-signup-link:hover {
+    color: #5c1a2b;
+    text-decoration: underline;
+}
+
+.nav-join-pill {
+    display: inline-block;
+    background-color: #5c1a2b;
+    color: #ffffff !important;
+    font-size: 1.05rem;
+    font-weight: 700;
+    padding: 12px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(92, 26, 43, 0.22);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-join-pill:hover {
+    background-color: #461220;
+    transform: translateY(-1px);
+}
+/* ===== Clean Navbar Links & Sign Up Pill Button ===== */
+.header .navbar a {
+    font-size: 1.08rem !important;
+    font-weight: 600 !important;
+    white-space: nowrap;
+}
+
+.nav-auth {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.nav-signup-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    color: #5c1a2b;
+    border: 1.5px solid #5c1a2b;
+    font-size: 0.92rem;
+    font-weight: 700;
+    padding: 8px 18px;
+    border-radius: 999px !important;
+    line-height: 1.2;
+    white-space: nowrap;
+    width: auto !important;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(92, 26, 43, 0.10);
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-signup-btn:hover {
+    background-color: #5c1a2b;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.nav-join-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #5c1a2b;
+    color: #ffffff !important;
+    font-size: 1.05rem;
+    font-weight: 700;
+    padding: 12px 28px;
+    border-radius: 999px !important;
+    line-height: 1.2;
+    white-space: nowrap;
+    width: auto !important;
+    text-decoration: none;
+    box-shadow: 0 6px 16px rgba(92, 26, 43, 0.22);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-join-pill:hover {
+    background-color: #44111f;
+    transform: translateY(-1px);
+}
+

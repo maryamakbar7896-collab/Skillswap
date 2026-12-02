@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="SkillSwap is a platform where people share skills, exchange knowledge and learn together.">
+
+    <title>SkillSwap | Learn, Share & Grow</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+
+        <a href="#home" class="logo">
+
+            <span class="logo-icon">
+                <svg viewBox="0 0 48 48" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 16L24 7L40 16L24 25L8 16Z"
+                        stroke="currentColor" stroke-width="3"
+                        stroke-linejoin="round"/>
+                    <path d="M8 25L24 34L40 25"
+                        stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round"/>
+                    <path d="M8 34L24 43L40 34"
+                        stroke="currentColor" stroke-width="3"
+                        stroke-linecap="round"/>
+                </svg>
+            </span>
+
+            <span>Skill<span class="logo-highlight">Swap.</span></span>
+
+        </a>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#how">How It Works</a>
+            <a href="#skills">Explore Skills</a>
+            <a href="#offer">Offer a Skill</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-auth">
+            <span id="current-user-badge" class="user-badge" style="display: none;"></span>
+            <button type="button" id="open-signup-btn" class="nav-signup-btn">Sign Up</button>
+            <a href="#join" class="nav-join-pill">Join Us</a>
+            <button type="button" id="logout-btn" class="secondary-btn" style="display: none;">Logout</button>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-text">
+
+                <p class="eyebrow">
+                    A COMMUNITY OF SHARED KNOWLEDGE
+                </p>
+
+                <h1>
+                    Skills Are Meant To Be
+                    <span>Shared.</span>
+                </h1>
+
+                <p>
+                    Discover new talents, share your knowledge,
+                    and connect with people who inspire you to grow.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#skills" class="primary-btn">
+                        Explore Skills →
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        Discover More
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    Learn Together. Grow Together.
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900"
+                    alt="Students learning and sharing knowledge">
+
+            </div>
+
+        </section>
+
+
+        <!-- STATS SECTION -->
+        <section class="stats">
+
+            <div class="stat-box">
+                <h2>Learn</h2>
+                <p>Something New</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>Share</h2>
+                <p>Your Knowledge</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>Grow</h2>
+                <p>Together</p>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+
+            <div class="about-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900"
+                    alt="People collaborating and learning together">
+
+            </div>
+
+            <div class="about-text">
+
+                <p class="eyebrow">WHO WE ARE</p>
+
+                <h2>
+                    Learning Becomes Better When We Share.
+                </h2>
+
+                <p>
+                    SkillSwap is a peer-to-peer learning platform
+                    designed to connect people with different talents.
+                    It gives everyone an opportunity to teach what
+                    they know and learn what they love.
+                </p>
+
+                <a href="#how" class="primary-btn">
+                    Learn More →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+        <section class="how" id="how">
+
+            <p class="eyebrow">SIMPLE STEPS</p>
+
+            <h2>How SkillSwap Works</h2>
+
+            <p class="section-intro">
+                Start your learning journey in three simple steps.
+            </p>
+
+            <div class="step-container">
+
+                <div class="step-card">
+                    <span>01</span>
+                    <h3>Discover</h3>
+                    <p>
+                        Explore different skills and find something
+                        you want to learn.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <span>02</span>
+                    <h3>Connect</h3>
+                    <p>
+                        Find people who can share their knowledge
+                        and experience with you.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <span>03</span>
+                    <h3>Exchange</h3>
+                    <p>
+                        Teach your skills and learn something
+                        valuable in return.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPLORE SKILLS -->
+        <section class="skills" id="skills">
+
+            <p class="eyebrow">FIND YOUR INTEREST</p>
+
+            <h2>Explore Popular Skills</h2>
+
+            <p class="section-intro">
+                Everyone has something special to share.
+                Discover your next learning opportunity.
+            </p>
+
+            <div class="skill-container">
+
+                <div class="skill-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600"
+                        alt="Web development">
+
+                    <h3>Web Development</h3>
+
+                    <p>Learn coding and website creation.</p>
+
+                    <button type="button" class="explore-skill-btn" data-skill="Web Development" data-desc="Learn coding and website creation.">Explore Skill →</button>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=600"
+                        alt="Graphic design">
+
+                    <h3>Graphic Design</h3>
+
+                    <p>Turn creative ideas into beautiful designs.</p>
+
+                    <button type="button" class="explore-skill-btn" data-skill="Graphic Design" data-desc="Turn creative ideas into beautiful designs.">Explore Skill →</button>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"
+                        alt="Photography">
+
+                    <h3>Photography</h3>
+
+                    <p>Learn the art of beautiful pictures.</p>
+
+                    <button type="button" class="explore-skill-btn" data-skill="Photography" data-desc="Learn the art of beautiful pictures.">Explore Skill →</button>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600"
+                        alt="Creative writing">
+
+                    <h3>Creative Writing</h3>
+
+                    <p>Improve writing and communication.</p>
+
+                    <button type="button" class="explore-skill-btn" data-skill="Creative Writing" data-desc="Improve writing and communication.">Explore Skill →</button>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600"
+                        alt="Language learning">
+
+                    <h3>Languages</h3>
+
+                    <p>Discover and practice new languages.</p>
+
+                    <button type="button" class="explore-skill-btn" data-skill="Languages" data-desc="Discover and practice new languages.">Explore Skill →</button>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=600"
+                        alt="Digital marketing">
+
+                    <h3>Digital Marketing</h3>
+
+                    <p>Explore online marketing skills.</p>
+
+                    <button type="button" class="explore-skill-btn" data-skill="Digital Marketing" data-desc="Explore online marketing skills.">Explore Skill →</button>
+
+                </div>
+
+            </div>
+
+            <!-- Selected Topic Box (Explore Skill click karne par open hota hai) -->
+            <div id="explore-topic-box" class="explore-topic-box" style="display: none;">
+                <div class="explore-topic-header">
+                    <h3 id="explore-topic-title">Topic</h3>
+                    <button type="button" id="close-explore-box" class="secondary-btn">Close ✕</button>
+                </div>
+                <p id="explore-topic-desc"></p>
+                <button type="button" id="use-topic-for-offer-btn" class="primary-btn">Offer or Learn This Skill →</button>
+            </div>
+
+            <!-- Shared Community Skills (Edit, Delete, Request Swap) -->
+            <div class="community-skills-box" id="community-skills-section">
+                <h3>Shared Community Skills</h3>
+                <div id="user-skills-list">Loading shared skills...</div>
+            </div>
+
+        </section>
+
+
+        <!-- OFFER A SKILL -->
+        <section class="offer" id="offer">
+
+            <div class="offer-text">
+
+                <p class="eyebrow">SHARE YOUR TALENT</p>
+
+                <h2>
+                    Have a Skill?
+                    <span>Teach Someone.</span>
+                </h2>
+
+                <p>
+                    Your knowledge can make a difference.
+                    Share your skills, help others learn,
+                    and become part of a growing learning community.
+                </p>
+
+                <form id="offer-skill-form" class="app-form" action="/api/skills" method="POST">
+                    <div class="form-group">
+                        <label for="offer-name">Your Name</label>
+                        <input type="text" id="offer-name" name="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="offer-email">Your Email</label>
+                        <input type="email" id="offer-email" name="email" placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skill-offered">Skill You Can Teach</label>
+                        <input type="text" id="skill-offered" name="skillOffered" placeholder="e.g., JavaScript, UI Design" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skill-wanted">Skill You Want to Learn</label>
+                        <input type="text" id="skill-wanted" name="skillWanted" placeholder="e.g., Photography, English" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skill-level">Experience Level</label>
+                        <select id="skill-level" name="level">
+                            <option value="Beginner">Beginner</option>
+                            <option value="Intermediate" selected>Intermediate</option>
+                            <option value="Advanced">Advanced</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="primary-btn" id="offer-submit-btn">
+                        Offer Your Skill →
+                    </button>
+
+                    <button type="button" class="secondary-btn" id="cancel-edit-btn" style="display: none;">
+                        Cancel Edit
+                    </button>
+
+                    <p class="form-status" id="offer-status" aria-live="polite"></p>
+                </form>
+
+            </div>
+
+            <div class="offer-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=900"
+                    alt="People sharing ideas and teaching skills">
+
+            </div>
+
+        </section>
+
+
+        <!-- FIND A LEARNING PARTNER -->
+        <section class="partner" id="partner">
+
+            <p class="eyebrow">LEARN FROM EACH OTHER</p>
+
+            <h2>Find Your Learning Partner</h2>
+
+            <p>
+                Connect with people who have the skills you want
+                to learn and share what you know in return.
+            </p>
+
+            <a href="#join" class="primary-btn" id="find-partner-btn">
+                Find a Partner →
+            </a>
+
+        </section>
+
+
+        <!-- WHY CHOOSE US -->
+        <section class="why">
+
+            <p class="eyebrow">OUR PURPOSE</p>
+
+            <h2>Why Choose SkillSwap?</h2>
+
+            <div class="why-container">
+
+                <div class="why-card">
+                    <h3>✦ Learn Together</h3>
+                    <p>
+                        Learning becomes easier through
+                        collaboration and teamwork.
+                    </p>
+                </div>
+
+                <div class="why-card">
+                    <h3>✦ Share Knowledge</h3>
+                    <p>
+                        Every individual has valuable
+                        skills and knowledge to share.
+                    </p>
+                </div>
+
+                <div class="why-card">
+                    <h3>✦ Build Connections</h3>
+                    <p>
+                        Meet people with similar interests
+                        and learning goals.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials">
+
+            <p class="eyebrow">COMMUNITY STORIES</p>
+
+            <h2>What Makes SkillSwap Special?</h2>
+
+            <div class="testimonial-container">
+
+                <div class="testimonial-card">
+
+                    <p>
+                        "Sharing knowledge helps everyone
+                        improve and discover new opportunities."
+                    </p>
+
+                    <h3>Learn Together</h3>
+
+                    <span>Our Learning Community</span>
+
+                </div>
+
+
+                <div class="testimonial-card">
+
+                    <p>
+                        "Everyone has something valuable to teach.
+                        Every skill has the power to inspire."
+                    </p>
+
+                    <h3>Share Your Talent</h3>
+
+                    <span>Our Learning Community</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- JOIN COMMUNITY -->
+        <section class="join" id="join">
+
+            <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+
+            <h2>
+                Be Part of Something
+                <span>Creative.</span>
+            </h2>
+
+            <p>
+                Learn something new. Teach someone something valuable.
+                Grow with SkillSwap.
+            </p>
+
+            <form id="join-form" class="app-form" action="/api/join" method="POST">
+                <div class="form-group">
+                    <label for="join-name">Full Name</label>
+                    <input type="text" id="join-name" name="name" placeholder="Your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="join-email">Email Address</label>
+                    <input type="email" id="join-email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="join-interest">Main Interest</label>
+                    <input type="text" id="join-interest" name="interest" placeholder="What do you want to learn or teach?" required>
+                </div>
+
+                <button type="submit" class="primary-btn" id="join-submit-btn">
+                    Join Our Community →
+                </button>
+
+                <p class="form-status" id="join-status" aria-live="polite"></p>
+            </form>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>Let's Connect & Grow Together</h2>
+
+            <p>
+                Have questions or ideas? We would love to hear from you.
+            </p>
+
+            <form id="contact-form" class="app-form" action="/api/contact" method="POST">
+                <div class="form-group">
+                    <label for="contact-name">Your Name</label>
+                    <input type="text" id="contact-name" name="name" placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-email">Your Email</label>
+                    <input type="email" id="contact-email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" rows="4" placeholder="Write your question or idea..." required></textarea>
+                </div>
+
+                <button type="submit" class="secondary-btn" id="contact-submit-btn">
+                    Contact Us →
+                </button>
+
+                <p class="form-status" id="contact-status" aria-live="polite"></p>
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- LOGIN / SIGN UP MODAL -->
+    <div id="auth-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-box">
+            <button type="button" id="close-auth-modal" class="modal-close-btn">✕</button>
+
+            <div class="auth-tabs">
+                <button type="button" id="tab-login-btn" class="auth-tab active">Login</button>
+                <button type="button" id="tab-signup-btn" class="auth-tab">Sign Up</button>
+            </div>
+
+            <form id="login-form" class="app-form">
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="Enter password" required>
+                </div>
+                <button type="submit" class="primary-btn">Login</button>
+                <p id="login-status" class="form-status"></p>
+            </form>
+
+            <form id="signup-form" class="app-form" style="display: none;">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" placeholder="Your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email</label>
+                    <input type="email" id="signup-email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" placeholder="Create a password" required>
+                </div>
+                <button type="submit" class="primary-btn">Create Account</button>
+                <p id="signup-status" class="form-status"></p>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+
+                    <span class="logo-icon">
+                        <svg viewBox="0 0 48 48" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 16L24 7L40 16L24 25L8 16Z"
+                                stroke="currentColor" stroke-width="3"/>
+                            <path d="M8 25L24 34L40 25"
+                                stroke="currentColor" stroke-width="3"/>
+                            <path d="M8 34L24 43L40 34"
+                                stroke="currentColor" stroke-width="3"/>
+                        </svg>
+                    </span>
+
+                    <span>Skill<span class="logo-highlight">Swap.</span></span>
+
+                </a>
+
+                <p>
+                    Learn a Skill. Teach a Skill. Grow Together.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#how">How It Works</a>
+                <a href="#skills">Explore Skills</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Explore</h3>
+
+                <a href="#offer">Offer a Skill</a>
+                <a href="#partner">Find a Partner</a>
+                <a href="#join">Join Community</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 SkillSwap. Educational Project.
+            </p>
+
+            <p>Made with creativity & passion.</p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript File Link -->
+    <script src="/static/script.js"></script>
+
+
+</body>
+</html>
